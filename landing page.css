@@ -1,0 +1,276 @@
+body{
+    height: 100vh;
+    margin: 0;
+    
+
+
+    background-image: url(./images/bg-header-desktop.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+
+.header{
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+    height:400px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 18px;
+    gap: 0px;
+}
+
+.header h1{
+   margin-top: -10px;
+   color: hsl(210, 10%, 33%);
+}
+
+.header p{
+    margin-top: -90px;
+    color:hsl(201, 11%, 66%) ;
+}
+
+.buttons{
+    margin-top:-70px;
+    display: flex;
+    gap: 20px;
+}
+
+.buttons :hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+#iOS-btn{ 
+    background-color: hsl(171, 66%, 44%) ;
+    width: 50%;
+    height: 100%;
+    border-radius: 100px;
+    border: 4px  hsl(171, 66%, 44%) solid;
+    color: white
+}
+
+
+#Mac-btn{
+    background-color: hsl(171, 66%, 44%) ;
+    width: 50%;
+    height: 100%;
+    border-radius: 100px;
+    border: 4px  hsl(171, 66%, 44%) solid;
+    color: white;
+}
+
+.snippets{
+    margin-top: 100px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.snippets h2{
+    color: hsl(210, 10%, 33%)
+}
+
+.snippets p{
+    color: hsl(201, 11%, 66%);
+}
+
+.functions{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 18px;
+}
+
+#iMac{
+    width: 600px;
+    height: auto;
+}
+
+.functions h2{
+    color: hsl(210, 10%, 33%);
+}
+
+.functions p{
+    color: hsl(202, 11%, 66%);
+}
+
+
+.access{
+     margin-top: 100px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.access h2{
+    color: hsl(210, 10%, 33%);
+}
+
+.access p{
+    margin-top: -10px;
+    color: hsl(202, 11%, 66%);
+}
+
+.dev-class{
+    align-content: center;
+    justify-content: center;
+    display: flex;
+}
+
+#devices{
+    margin-top: 70px;
+    width: 700px;
+}
+
+.supercharge{
+    text-align: center;
+    font-size: 18px;
+}
+
+.supercharge h2{
+    color: hsl(210, 10%, 33%);
+}
+
+.supercharge{
+    color: hsl(202, 11%, 66%);
+}
+
+.boxes{
+    margin-top: 70px;
+    display:flex;
+    font-size: 18px;
+    justify-content: space-evenly;
+    text-align: center;
+}
+
+.boxes h3{
+    color: hsl(210, 10%, 33%);
+}
+
+.boxes p{
+    color: hsl(202, 11%, 66%);
+}
+
+.companies{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.OS{
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    font-size: 18px;
+    gap: 0px;    
+}
+
+.OS h2{
+    color: hsl(210, 10%, 33%);
+}
+
+.OS p{
+    margin-top: -10px;
+    color: hsl(202, 11%, 66%);
+}
+
+.btns{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#iOS{
+    background-color: hsl(171, 66%, 44%);
+    color: white;
+    width: 150%;
+    border-radius: 100px;
+    border: 4px  hsl(171, 66%, 44%) solid;
+}
+
+#Mac{
+    background-color: hsl(233, 100%, 69%);
+    width: 150%;
+    border-radius: 100px;
+    border: 4px hsl(233, 100%, 69%) solid;
+    color: white;
+}
+
+.btns :hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+
+.footer{
+    margin-top: 100px;
+    height: 150px;
+    width:100%;
+    background-color: #F2F3F4;
+    align-items: center;
+    justify-content: space-around;
+    display: grid;
+    grid-template-columns: repeat(6,15%);
+
+}
+
+.footers{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    text-decoration: none;
+    height: 60%;
+    grid-column: 3/6;
+    grid-template-rows:repeat(2/45%);
+    align-items: center;
+    text-align: start;
+    grid-column-gap: 5%;
+    grid-row-gap: 5%;
+}
+
+#ft-logo{
+    height: 40px;
+    width: 40px;
+}
+
+.footers a{
+    text-decoration: none;
+    color: hsl(201, 11%, 66%);
+    font-size: 18px;
+}
+
+.social-media{
+    grid-column: 6/9;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+
+.social-media :hover{
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
